@@ -53,3 +53,8 @@ Direkt verlinken geht auch: `?design=4` oder `?design=2#spiele`.
 ## Veröffentlichen
 
 Repo muss exakt `bunwichtig.github.io` heißen. Dann *Settings → Pages → Deploy from a branch → `main` / root*.
+
+## Unterseiten
+
+- `dev/flutsaum/` – **Flutsaum**, eigenes Fallblock-Spiel für Handy und PC. Eine einzelne Datei; Feldgröße, Tempo,
+  Gruppengröße und Flut stehen oben im Script unter „Stellschrauben“.
